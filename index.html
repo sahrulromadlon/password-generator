@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Password Generator</title>
+
+    <!-- BOOTSTRAP -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    />
+
+    <!-- CUSTOM STYLE -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div
+      class="container d-flex justify-content-center align-items-center min-vh-100"
+    >
+      <div class="d-flex flex-column card-custom">
+        <div class="d-flex flex-column gap-2 mt-2">
+          <h1>PASSWORD GENERATOR</h1>
+
+          <label for="passwordLength" class="text-uppercase fw-bold">
+            Password Length
+          </label>
+          <input
+            class="form-control form-control-lg fw-bold"
+            id="passwordLength"
+            type="number"
+            placeholder="Enter password length"
+          />
+
+          <label for="password" class="text-uppercase fw-bold">
+            Password
+          </label>
+          <input
+            class="form-control form-control-lg"
+            id="password"
+            type="text"
+            disabled
+          />
+
+          <button
+            class="btn btn-dark text-uppercase fw-bold btn-lg mt-2"
+            id="generateButton"
+          >
+            Generate Password
+          </button>
+
+          <a
+            class="btn btn-primary text-uppercase fw-bold btn-lg mt-2"
+            id="saveButton"
+          >
+            Save Password
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
